@@ -1,0 +1,6 @@
+{
+  "name": "Kalkulator Waris Faraid Syafi'ie",
+  "description": "Aplikasi perhitungan harta warisan (Faraid) Mazhab Imam Syafi'i dengan mode offline PWA dan sinkronisasi otomatis cloud GitHub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
